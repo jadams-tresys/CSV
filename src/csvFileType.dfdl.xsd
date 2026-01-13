@@ -49,15 +49,15 @@ SOFTWARE.
     <sequence dfdl:separator="%NL;" dfdl:separatorPosition="postfix">
       <element name="header" minOccurs="0" dfdl:occursCountKind="implicit">
         <complexType>
-          <sequence dfdl:separator=",">
-            <element name="title" type="xs:string" maxOccurs="unbounded"/>
+          <sequence dfdl:separator="," dfdl:separatorSuppressionPolicy="never">
+            <element name="title" type="xs:string" maxOccurs="8"/>
           </sequence>
         </complexType>
       </element>
       <element name="record" maxOccurs="unbounded">
         <complexType>
-          <sequence dfdl:separator=",">
-            <element name="item" type="xs:string" maxOccurs="unbounded"/>
+          <sequence dfdl:separator="," dfdl:separatorSuppressionPolicy="never">
+            <element name="item" type="xs:string" maxOccurs="8"/>
           </sequence>
         </complexType>
       </element>
